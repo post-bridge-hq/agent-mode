@@ -1,5 +1,7 @@
 # Post Bridge Agent Mode
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-post-bridge-hq-agent-mode-8f5e9a79/badge.svg)](https://www.tensorblock.co/mcp/servers/github-post-bridge-hq-agent-mode-8f5e9a79)
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Version](https://img.shields.io/badge/version-1.1.5-green.svg)]()
 [![npm](https://img.shields.io/badge/npm-postbridge-cli-CB3837)](https://www.npmjs.com/package/postbridge-cli)
